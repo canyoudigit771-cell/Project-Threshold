@@ -1,2 +1,2 @@
-# Project-Threshold
-Pont of Entry
+# Threshold
+Point of Entry
